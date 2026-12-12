@@ -1,0 +1,13 @@
+# .NET build outputs
+**/bin/
+**/obj/
+.vs/
+
+# IDE state
+.vscode/*.user
+
+# Runtime data
+*.db
+*.db-shm
+*.db-wal
+Logs/
